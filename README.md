@@ -22,4 +22,9 @@ I used to fix aircraft. Now I build software. ✈️ → 💻
 - [poki-workout](https://github.com/Pitipume/poki-workout): my own mobile workout app
 - [stock-soup](https://github.com/Pitipume/stock-soup): trading research and backtesting (Python)
 
-[LinkedIn](https://www.linkedin.com/in/pitipume-boonyawan-035b11237)
+**Find me on**
+
+<p align="left">
+<a href="https://github.com/pitipume" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /></picture></a>
+<a href="https://www.linkedin.com/in/pitipume-boonyawan-035b11237" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /></a>
+</p>
